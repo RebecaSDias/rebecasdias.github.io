@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebeca Sirio Dias | Full Stack, IA e Games</title>
+<meta name="description" content="Rebeca Sirio Dias, estudante de Engenharia de Software buscando estágio ou vaga júnior em Full Stack, IA e desenvolvimento de jogos.">
+<meta name="theme-color" content="#050805">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rebeca Sirio Dias | Full Stack, IA e Games">
+<meta property="og:description" content="Estágio ou júnior em Full Stack, IA e jogos. Automações com n8n, Supabase, Python, C e Arduino.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Ir para o conteúdo</a>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="Rebeca Sirio Dias">&gt; rebeca<span class="cursor">_</span></a>
+  <nav aria-label="Principal">
+    <a href="#projetos" data-i18n="nav_projects">Projetos</a>
+    <a href="#sobre" data-i18n="nav_about">Sobre</a>
+    <a href="#trajetoria" data-i18n="nav_path">Trajetória</a>
+    <a href="#contato" data-i18n="nav_contact">Contato</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+  <button type="button" class="crt-toggle" id="crt" aria-pressed="true" aria-label="Efeito CRT / CRT effect" title="CRT">CRT</button>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <p class="badge"><span class="dot"></span><span data-i18n="badge">Aberta a oportunidades: estágio e júnior</span></p>
+    <h1><span data-i18n="h1_a">Construindo software com</span> <em data-i18n="h1_b">IA, web, jogos e hardware</em></h1>
+    <p class="lead" data-i18n="lead">Sou Rebeca Sirio Dias, estudante de Engenharia de Software. Busco estágio ou vaga júnior em Full Stack, Inteligência Artificial ou desenvolvimento de jogos, com experiência em automações, front end e trabalho em equipe.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projetos" data-i18n="cta_projects">Ver projetos</a>
+      <a class="btn" href="mailto:becca.siriodias@gmail.com" data-i18n="cta_mail">Enviar e-mail</a>
+      <a class="btn" id="cv-btn" href="#" hidden data-i18n="cta_cv">Baixar CV</a>
+    </div>
+    <ul class="facts" aria-label="Resumo">
+      <li><b data-i18n="f1_k">Formação</b><span data-i18n="f1_v">Engenharia de Software, USJT · 7º semestre · 2027</span></li>
+      <li><b data-i18n="f2_k">Destaque</b><span data-i18n="f2_v">1º lugar no Hackathon Atria</span></li>
+      <li><b data-i18n="f3_k">Local</b><span data-i18n="f3_v">Guarulhos, SP · aberta a remoto</span></li>
+      <li><b data-i18n="f4_k">Inglês</b><span data-i18n="f4_v">B1+ com boa conversação</span></li>
+    </ul>
+  </section>
+
+  <section id="projetos">
+    <h2><span class="hash">01</span> <span data-i18n="h_projects">Projetos</span></h2>
+
+    <article class="card feature">
+      <div class="card-head">
+        <h3>JuriTech</h3>
+        <span class="tag gold" data-i18n="jt_award">🏆 1º lugar · Hackathon Atria</span>
+      </div>
+      <p data-i18n="jt_desc">Plataforma de contratos para advogados, desenvolvida em equipe de 5 pessoas. Fui responsável pelas automações em n8n e pelo front end, integrando IA, Supabase e outros serviços.</p>
+      <ul class="chips"><li>n8n</li><li>Supabase</li><li>IA</li><li>Front end</li><li>Integrações</li></ul>
+      <p class="links"><a href="https://github.com/RebecaSDias/juritrack-ai-hub" target="_blank" rel="noopener" data-i18n="l_code">Código no GitHub ↗</a></p>
+    </article>
+
+    <div class="grid">
+      <article class="card">
+        <div class="card-head"><h3>A Baía do Homem Morto</h3><span class="tag" data-i18n="bm_tag">Individual · Jogo · IA</span></div>
+        <p data-i18n="bm_desc">RPG textual de piratas com combate por turnos, escolha de classes e evolução de atributos. Criado para a disciplina de IA, aplica IA simbólica baseada em regras: os inimigos decidem suas ações pelo estado da batalha.</p>
+        <ul class="chips"><li>Python</li><li>Pygame</li></ul>
+        <p class="links"><a href="https://github.com/RebecaSDias/A-Baia-do-Homem-Morto" target="_blank" rel="noopener" data-i18n="l_code">Código no GitHub ↗</a></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head"><h3>Sistema de Segurança Residencial</h3><span class="tag" data-i18n="ss_tag">Grupo de 5 · C</span></div>
+        <p data-i18n="ss_desc">Simulação de alarme residencial com detecção de movimento por webcam (comparação de imagens em tons de cinza). Disciplina de Organização de Computadores e Sistemas Operacionais. Implementei a troca de senha, a detecção de movimento e opções de simulação, como "cliente dentro da residência".</p>
+        <ul class="chips"><li>C</li><li>ESCAPI</li><li>API do Windows</li></ul>
+        <p class="links"><a href="https://github.com/RebecaSDias/sistema-seguranca-residencial" target="_blank" rel="noopener" data-i18n="l_code">Código no GitHub ↗</a></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head"><h3>Irrigador automático</h3><span class="tag" data-i18n="ir_tag">Grupo · Hardware</span></div>
+        <p data-i18n="ir_desc">Sistema de irrigação em C, montado com Arduino Uno: 3 entradas (umidade do solo, botão manual e boia de nível) e 2 saídas (bomba e LED de alerta). A bomba liga abaixo de 30% de umidade e só desliga a partir de 60%, e nunca roda com a caixa d'água vazia. Monitor Serial a 9600 baud.</p>
+        <ul class="chips"><li>Arduino</li><li>C</li><li>Sensores</li></ul>
+        <p class="links"><a href="https://github.com/RebecaSDias/Sistema-de-Irriga-o-Autom-tica-com-Arduino" target="_blank" rel="noopener" data-i18n="l_code">Código no GitHub ↗</a></p>
+      </article>
+
+      <article class="card">
+        <div class="card-head"><h3>Am I a Robot?</h3><span class="tag" data-i18n="ar_tag">Web · autoral</span></div>
+        <p data-i18n="ar_desc">Experiência interativa com estética de computador retrô: teste de "humanidade" com relatório exportável, interface bilíngue, terminal com comandos secretos e o minijogo Snake.exe. Feito sem frameworks.</p>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Canvas</li></ul>
+        <p class="links"><a href="https://github.com/RebecaSDias/am-i-a-robot" target="_blank" rel="noopener" data-i18n="l_code">Código no GitHub ↗</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2><span class="hash">02</span> <span data-i18n="h_about">Sobre</span></h2>
+    <div class="about">
+      <p data-i18n="about_1">Estou no 7º semestre de Engenharia de Software na Universidade São Judas Tadeu, com formatura prevista para o fim de 2027. Gosto de transformar ideias em produtos que funcionam, seja uma automação com IA, uma interface ou um jogo.</p>
+      <p data-i18n="about_2">Minha criatividade aparece nos projetos autorais, e a disciplina vem do trabalho em equipe e dos projetos acadêmicos. Quero aplicar as duas coisas em um estágio ou vaga júnior.</p>
+      <h3 data-i18n="h_stack">Tecnologias</h3>
+      <dl class="stack">
+        <div><dt data-i18n="s1_k">Automação e IA</dt><dd>n8n · Supabase · <span data-i18n="s1_v">integrações entre sistemas</span></dd></div>
+        <div><dt data-i18n="s2_k">Linguagens</dt><dd>Python · C · JavaScript · HTML · CSS</dd></div>
+        <div><dt data-i18n="s3_k">Jogos</dt><dd>Python · Pygame</dd></div>
+        <div><dt data-i18n="s4_k">Hardware</dt><dd>Arduino</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="trajetoria">
+    <h2><span class="hash">03</span> <span data-i18n="h_path">Trajetória</span></h2>
+    <ol class="timeline">
+      <li><time>2026/1</time><div><b data-i18n="t1_t">Monitora de Inteligência Artificial</b><span data-i18n="t1_d">Universidade São Judas Tadeu. Apoio aos alunos nas aulas da disciplina.</span></div></li>
+      <li><time data-i18n="t2_time">Hackathon</time><div><b data-i18n="t2_t">1º lugar no Hackathon Atria</b><span data-i18n="t2_d">Com o JuriTech, em equipe de 5 pessoas. Fiquei com as automações em n8n e o front end.</span></div></li>
+      <li><time>→ 2027</time><div><b data-i18n="t3_t">Engenharia de Software</b><span data-i18n="t3_d">Universidade São Judas Tadeu. Atualmente no 7º semestre; formatura prevista para o fim de 2027.</span></div></li>
+      <li><time data-i18n="t4_time">Mai/2025</time><div><b data-i18n="t4_t">4 certificações Cisco Networking Academy</b><span data-i18n="t4_d">Concluídas entre 20 e 23 de maio de 2025.</span></div></li>
+    </ol>
+
+    <h3 class="sub" data-i18n="h_certs">Certificações</h3>
+    <ul class="certs">
+      <li><a href="certificados/cisco-introducao-ciberseguranca.pdf" target="_blank" rel="noopener"><span data-i18n="c1">Introdução à Cibersegurança</span><small>Cisco · 20/05/2025</small></a></li>
+      <li><a href="certificados/cisco-introducao-iot.pdf" target="_blank" rel="noopener"><span data-i18n="c2">Introdução à IoT e à Transformação Digital</span><small>Cisco · 21/05/2025</small></a></li>
+      <li><a href="certificados/cisco-hardware-computador.pdf" target="_blank" rel="noopener"><span data-i18n="c3">Fundamentos do Hardware do Computador</span><small>Cisco · 22/05/2025</small></a></li>
+      <li><a href="certificados/cisco-ciencia-de-dados.pdf" target="_blank" rel="noopener"><span data-i18n="c4">Introdução à Ciência de Dados</span><small>Cisco · 23/05/2025</small></a></li>
+    </ul>
+  </section>
+
+  <section id="contato">
+    <h2><span class="hash">04</span> <span data-i18n="h_contact">Contato</span></h2>
+    <p class="lead small" data-i18n="contact_lead">Vamos conversar? Respondo e-mails e mensagens no LinkedIn.</p>
+    <div class="contact">
+      <a class="btn primary" href="mailto:becca.siriodias@gmail.com" aria-label="E-mail">becca.siriodias@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/rebeca-sirio-dias-77580b32b/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/RebecaSDias" target="_blank" rel="noopener" aria-label="GitHub">GitHub ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Rebeca Sirio Dias</p>
+  <p><a id="ninkscript" href="#" hidden target="_blank" rel="noopener" data-i18n="foot_os">Ver versão interativa (NinkScript OS) ↗</a></p>
+  <p class="egg"><button type="button" id="egg" aria-label="sudo hire rebeca">$ sudo hire rebeca</button></p>
+  <p id="egg-out" class="egg-out" role="status" aria-live="polite"></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

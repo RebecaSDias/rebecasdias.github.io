@@ -1,0 +1,9 @@
+{
+  "name": "rebeca-portfolio",
+  "version": "8.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "dev": "npx --yes serve . -l 3000"
+  }
+}
